@@ -3,6 +3,8 @@ import pandas as pd
 
 dataFile = pandas.read_csv("Figuras.csv")
 
+print("Procesando figuras... \n")
+
 areas = []
 perimetros = []
 
